@@ -59,6 +59,8 @@
 
 ## 影片教學
 
-[YouTube：EmilyDuet](https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ)
+5 分鐘完整教學（2026-12-23 14:00 公開）：https://youtu.be/Ea0eRFkvzxw
+
+頻道：[EmilyDuet](https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ)
 
 授權：MIT。Gemini 是 Google 的商標，本專案和 Google 無關。

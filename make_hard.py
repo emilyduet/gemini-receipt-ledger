@@ -1,3 +1,4 @@
+# 製作：EmilyDuet（YouTube）https://github.com/emilyduet/gemini-receipt-ledger　授權：CC BY-NC 4.0，分享請標示出處
 """第二關：10 張攤在桌上只拍一張；其中 3 張動手腳。標準答案在 truth_hard.csv（不會被覆蓋）。先跑 make_receipts.py。"""
 import random
 import numpy as np

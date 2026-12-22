@@ -63,4 +63,4 @@
 
 頻道：[EmilyDuet](https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ)
 
-授權：MIT。Gemini 是 Google 的商標，本專案和 Google 無關。
+授權：[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant)。可以分享和修改，請標示 EmilyDuet 並附上本專案連結；不可以商業使用。Gemini 是 Google 的商標，本專案和 Google 無關。

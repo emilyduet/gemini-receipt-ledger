@@ -1,3 +1,4 @@
+# 製作：EmilyDuet（YouTube）https://github.com/emilyduet/gemini-receipt-ledger　授權：CC BY-NC 4.0，分享請標示出處
 """對分：python check.py            （檢查 results/ 全部）
       python check.py 我的結果.csv --hard   （跟第二關標準答案比，不加 --hard 就跟第一關比）
 用店名對列，第二關的重複收據只算一次。單號另外算分：讀錯和「沒讀出來」分開列。"""

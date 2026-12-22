@@ -1,3 +1,4 @@
+# 製作：EmilyDuet（YouTube）https://github.com/emilyduet/gemini-receipt-ledger　授權：CC BY-NC 4.0，分享請標示出處
 """產生 10 張虛構示範收據（photo-like）（標準答案在 truth.csv，不會被覆蓋）。需要 Pillow、numpy 和微軟正黑體／標楷體。"""
 import csv, random
 import numpy as np
